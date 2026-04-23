@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Descendants of Ignacio Guerra Canamar</title>
+<link rel="stylesheet" href="family-tree.css">
+</head>
+<body>
+
+<h1>Descendants of Ignacio Guerra Canamar</h1>
+<p class="subtitle">Interactive genealogy tree &mdash; 753 persons</p>
+
+<div class="search-panel">
+  <div class="search-group">
+    <label for="nameSearch">Search by Name</label>
+    <input type="text" id="nameSearch" placeholder="e.g. Elena Guerra">
+  </div>
+  <div class="search-group">
+    <label for="yearFrom">Year From</label>
+    <input type="number" id="yearFrom" min="1600" max="1900" placeholder="1633">
+  </div>
+  <div class="search-group">
+    <label for="yearTo">Year To</label>
+    <input type="number" id="yearTo" min="1600" max="1900" placeholder="1900">
+  </div>
+  <button id="btnClear">Clear</button>
+  <div class="result-count" id="resultCount"></div>
+</div>
+
+<div class="marriage-legend">
+  <span class="legend-item"><span class="legend-swatch m1"></span> 1st Marriage &mdash; Maria Cavazos de la Garza
+    <button class="legend-toggle" id="btnToggleM1" title="Expand/Collapse 1st Marriage">&#9660; Toggle Descendants</button>
+  </span>
+  <span class="legend-item"><span class="legend-swatch m2"></span> 2nd Marriage &mdash; Catalina Fernandez de Tijerina
+    <button class="legend-toggle" id="btnToggleM2" title="Expand/Collapse 2nd Marriage">&#9660; Toggle Descendants</button>
+  </span>
+</div>
+
+<div class="expand-controls">
+  <button id="btnExpandAll">Expand All</button>
+  <button id="btnCollapseAll">Collapse All</button>
+</div>
+
+<div class="tree" id="tree"></div>
+
+<script type="module" src="family-tree.js"></script>
+</body>
+</html>
